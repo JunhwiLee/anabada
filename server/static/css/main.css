@@ -1,0 +1,151 @@
+html, body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  margin: auto;
+  width: 100%;
+  height: 100vh;
+  max-width: 1440px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  overflow: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+main::-webkit-scrollbar {
+  display: none;
+}
+main > .header {
+  position: sticky;
+  top: calc(50% - 32px);
+  flex: 1 0 400px;
+  width: 100%;
+  max-width: 100%;
+  color: #fff;
+  margin: 32px auto;
+}
+main > .header > div {
+  margin: auto;
+  width: fit-content;
+}
+main > .header h1 {
+  font-size: 80px;
+  font-weight: bolder;
+  margin: 0;
+}
+@media (max-width: 800px) {
+  main > .header h1 {
+    font-size: 40px;
+  }
+}
+main > .header span {
+  margin: 4px;
+}
+@media (max-width: 800px) {
+  main > .header {
+    position: static;
+  }
+}
+main > .content {
+  margin: 32px;
+  border-radius: 8px;
+  padding: 24px;
+  flex: 1 0 50%;
+  color: #fff;
+  background: linear-gradient(to bottom, rgba(0, 32, 54, 0.1882352941) 50%, rgba(0, 32, 54, 0.6) 100%);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 32px;
+  column-gap: 16px;
+}
+main > .content > .role {
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+main > .content > .role li {
+  margin: 12px 0;
+}
+main > .content > .rank > ol, main > .content > .rank > ul, main > .content > .loto-result > ol, main > .content > .loto-result > ul, main > .content > .recent > ul, main > .content > .events > ul {
+  height: fit-content;
+  max-height: 200px;
+  overflow-y: scroll;
+}
+main > .content > .rank > ol::-webkit-scrollbar, main > .content > .rank > ul::-webkit-scrollbar, main > .content > .loto-result > ol::-webkit-scrollbar, main > .content > .loto-result > ul::-webkit-scrollbar, main > .content > .recent > ul::-webkit-scrollbar, main > .content > .events > ul::-webkit-scrollbar {
+  width: 12px;
+  border-radius: 6px;
+  background-color: rgba(0, 0, 0, 0.1882352941);
+}
+main > .content > .rank > ol::-webkit-scrollbar-thumb, main > .content > .rank > ul::-webkit-scrollbar-thumb, main > .content > .loto-result > ol::-webkit-scrollbar-thumb, main > .content > .loto-result > ul::-webkit-scrollbar-thumb, main > .content > .recent > ul::-webkit-scrollbar-thumb, main > .content > .events > ul::-webkit-scrollbar-thumb {
+  width: 12px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.1882352941);
+}
+main > .content > .rank li, main > .content > .loto-result li, main > .content > .recent li, main > .content > .events li {
+  margin: 12px 0;
+}
+@media (max-width: 800px) {
+  main > .content > .rank, main > .content > .loto-result, main > .content > .recent, main > .content > .events {
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+}
+@media (max-width: 800px) {
+  main > .content {
+    margin: 32px 12px;
+    font-size: 0.8em;
+  }
+  main > .content ol, main > .content ul {
+    padding-left: 4px;
+  }
+}
+
+main > .content > .events ul {
+  padding-left: 8px; 
+  list-style-position: inside;
+}
+
+.events li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.events li span:first-child {
+  flex: 1;
+  text-align: left;
+}
+
+.events li span:last-child {
+  text-align: right;
+  white-space: nowrap;
+  margin-left: 8px; /* 여백 조정 */
+}
+
+.ongoing {
+  padding: 12px;
+  padding-left: 8px;
+  background-color: rgba(144, 238, 144, 0.2); /* Light green with transparency */
+}
+
+.upcoming {
+  padding: 12px;
+  padding-left: 8px;
+  background-color: rgba(173, 216, 230, 0.2); /* Light blue with transparency */
+}
+
+.ended {
+  padding: 12px;
+  padding-left: 8px;
+  background-color: rgba(255, 255, 255, 0); /* Light green with transparency */
+}
+
+/* .ended {
+  padding: 12px;
+} */
+
+/*# sourceMappingURL=main.css.map */
